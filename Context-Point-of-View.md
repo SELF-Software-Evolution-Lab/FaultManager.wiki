@@ -1,4 +1,4 @@
-# Context View
+# Context Point of View
 
 Describe the relationships, dependencies and interactions between the
 system and its environment
