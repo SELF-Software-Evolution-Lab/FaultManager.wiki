@@ -2,10 +2,7 @@
 
 This project aims to achieve an implementation of Fault Manager as depicted in A Research Agenda for IoT Adaptive Architectures
  
-
-
-
-![logo](http://i67.tinypic.com/20f6lps.jpg)
+![IoT Architecture for adaptation (J. Ariza, C. Mendoza, K. Garcés, y N. Cardozo, «A Research Agenda for IoT Adaptive Architectures», Universidad de los Andes) - fault state manager](https://user-images.githubusercontent.com/20938243/44950362-72e0ab80-ae0b-11e8-9dcb-442ce158072f.jpg)
 
 ## Architectural Views
 * [[Context]] - _Líder del Grupo_
