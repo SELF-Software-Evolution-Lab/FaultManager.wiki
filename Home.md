@@ -6,9 +6,5 @@ This project aims to achieve an implementation of Fault Manager as depicted in A
 
 ## Manuals
 [User Manual](https://github.com/SELF-Software-Evolution-Lab/FaultManager/files/2592505/User.Manual.docx)
-
-## Architectural Views
-* [[Context Point of View]]
-* [[Information Point of View]]
-* [[Functional Point of View]]
-* [[Deployment Point of View]]
+[Installation Manual](https://github.com/SELF-Software-Evolution-Lab/FaultManager/files/2592506/Installation.Manual.docx)
+[Developer Manual](https://github.com/SELF-Software-Evolution-Lab/FaultManager/files/2592507/Developer.Manual.docx)
